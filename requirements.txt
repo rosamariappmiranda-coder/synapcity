@@ -1,0 +1,7 @@
+# Bibliotecas necessárias para o Synapcity
+
+# feedparser: lê e interpreta feeds RSS dos sites de notícias
+feedparser
+
+# jinja2: usa o template HTML para gerar a página web automaticamente
+jinja2

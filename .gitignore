@@ -1,0 +1,18 @@
+# Arquivos gerados automaticamente pelo Synapcity (dados brutos temporários)
+noticias.json
+
+# Segredos (nunca vão pro GitHub)
+.env
+
+# Lixo do Python (arquivos temporários criados automaticamente)
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambiente virtual (se criar no futuro)
+.venv/
+venv/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
